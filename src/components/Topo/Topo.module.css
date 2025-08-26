@@ -1,0 +1,46 @@
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: goldenrod;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  font-size: 15px;
+  color: black;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: goldenrod;
+}
+
+.icones {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.icone {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.icone:hover {
+  color: goldenrod;
+}
